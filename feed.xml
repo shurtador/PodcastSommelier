@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:podcast="https://podcastindex.org/namespace/1.0">
+ <channel>
+  <title>Podcast Sommelier</title>
+  <link>https://shurtador.github.io/PodcastSommelier</link>
+  <description>A private listening feed for Steven Hurtado Roldan. Each episode is a themed mashup of short excerpts from public podcasts, picked for AI and business strategy at Simpladocs, with chapter markers and a clickable timestamp index back to the original episodes.</description>
+  <language>en</language>
+  <atom:link href="https://shurtador.github.io/PodcastSommelier/feed.xml" rel="self" type="application/rss+xml"/>
+  <itunes:author>Steven Hurtado Roldan</itunes:author>
+  <itunes:subtitle>Key ideas from the podcasts that matter, cut into one listen</itunes:subtitle>
+  <itunes:summary>A private listening feed for Steven Hurtado Roldan. Each episode is a themed mashup of short excerpts from public podcasts, picked for AI and business strategy at Simpladocs, with chapter markers and a clickable timestamp index back to the original episodes.</itunes:summary>
+  <itunes:type>episodic</itunes:type>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:category text="Business"/>
+  <itunes:image href="https://shurtador.github.io/PodcastSommelier/cover.jpg"/>
+  <image><url>https://shurtador.github.io/PodcastSommelier/cover.jpg</url><title>Podcast Sommelier</title><link>https://shurtador.github.io/PodcastSommelier</link></image>
+  <itunes:block>yes</itunes:block>
+  <podcast:locked>yes</podcast:locked>
+  <lastBuildDate>Fri, 11 Dec 2026 09:59:36 -0500</lastBuildDate>
+  <item>
+   <title>001 | Ode: the AI services playbook (27-minute mashup)</title>
+   <description>21 short clips from 6 episodes with Ode with Anthropic (formerly Fractional AI): how an AI-native services firm scopes, prices, builds and staffs engagements. A soft tone marks each switch to a new podcast, and a two-note chime marks each new theme. There is no narrator.
+
+KEY TAKEAWAYS FOR SIMPLADOCS AI &amp; BUSINESS STRATEGY
+- Sell outcomes with small, elite pods (about four people), not hours. Hourly billing punishes you when AI makes the work faster.
+- Agree one dollar-denominated business case before scoping. Skip the "500 POCs" trap: ship one production-grade phase one in 2 to 4 months and use it to sell the roadmap.
+- Put an eval in place in week one and start with the simplest system. Blind grading of old versus new output by the client's own expert is the proof.
+- Offer at-risk or value-based pricing only where a per-unit metric exists, and keep a base fee that covers salaries. The $250K starting-project figure is from March 2025, so treat it as dated.
+- Build into the screens people already use and automate the part of the job they dislike. A new chatbot is the wrong default.
+
+SOURCE PODCASTS
+- TechCrunch Equity: Inside Ode with Anthropic, the startup betting AI services are the future of enterprise (2026-07-15) https://techcrunch.com/video/inside-ode-with-anthropic-the-startup-betting-ai-services-are-the-future-of-enterprise/
+- Latent Space: Inside Ode with Anthropic's $1.5B AI Services Bet (Eddie Siegel &amp; Hugh Wimberly) (2026-12-04) https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/inside_ode_with_anthropic_s_1_5b_ai_services_bet_eddie_siegel_hugh_wimberly
+- Every (Thesis panel): Anthropic &amp; Ode Engineers on How Established Companies Win with AI (2026-11-16) https://www.youtube.com/watch?v=7rNz3bheY6k
+- Proof of Work: AI Value Creation: Chris Taylor, Fractional AI | 84% Cost Savings &amp; 30-Second Turnarounds: The PE Playbook for Production-Grade AI (2025-11-20) https://www.buzzsprout.com/2557757/episodes/18227569-chris-taylor-fractional-ai-84-cost-savings-30-second-turnarounds-the-pe-playbook-for-production-grade-ai
+- Private Equity FunCast: From Hype to Impact: Deploying GenAI in Real Businesses (2025-03-25) https://podcasts.apple.com/gb/podcast/from-hype-to-impact-deploying-genai-in-real-businesses/id712327513?i=1000700771645
+- Marktechpost: Exclusive Talk with Eddie Siegel, CTO/Co-Founder at Ode with Anthropic (2026-09-24) https://www.youtube.com/watch?v=4o7PCGd63i4
+
+TIMESTAMP INDEX
+
+Why AI-native services
+00:00 Four-person teams can transform a business - Chris Taylor and Eddie Siegel, TechCrunch Equity (source at 28:31: https://www.youtube.com/watch?v=ZMqVpeOZZ6I&amp;t=1711s)
+01:21 Be a tiny elite team, not an hourly mega-firm - the Ode team, Latent Space (source at 31:39: https://www.youtube.com/watch?v=KpqDOP3YoTo&amp;t=1899s)
+01:55 Why Anthropic and PE: buying Claude doesn't transform a company - the Ode team, Latent Space (source at 34:31: https://www.youtube.com/watch?v=KpqDOP3YoTo&amp;t=2071s)
+
+Selling and scoping
+03:36 Pulling out the process experts can't articulate - Hugh Wimberly, Every Thesis panel (source at 07:35: https://www.youtube.com/watch?v=7rNz3bheY6k&amp;t=455s)
+05:03 Scoping an engagement: day-in-the-life interviews - the Ode team, Latent Space (source at 47:51: https://www.youtube.com/watch?v=KpqDOP3YoTo&amp;t=2871s)
+05:58 Bad client ideas: the "build me a chatbot" ask - the Ode team, Latent Space (source at 1:03:37: https://www.youtube.com/watch?v=KpqDOP3YoTo&amp;t=3817s)
+06:38 Declining or de-risking risky asks - the Ode team, Latent Space (source at 1:06:50: https://www.youtube.com/watch?v=KpqDOP3YoTo&amp;t=4010s)
+08:07 The "500 POCs" trap - Chris Taylor, Proof of Work (source at 13:57: https://www.youtube.com/watch?v=sVb3QmqucEg&amp;t=837s)
+09:55 Rank 10-20 ideas, ship a small phase one - Chris Taylor, Proof of Work (source at 16:46: https://www.youtube.com/watch?v=sVb3QmqucEg&amp;t=1006s)
+
+Pricing and outcome-based deals
+11:33 A ~$250K, 2-4 month starting project - Chris Taylor, PE FunCast (source at 33:08: https://podcasts.apple.com/gb/podcast/from-hype-to-impact-deploying-genai-in-real-businesses/id712327513?i=1000700771645)
+12:17 Value-based and at-risk pricing - the Ode team, Latent Space (source at 51:15: https://www.youtube.com/watch?v=KpqDOP3YoTo&amp;t=3075s)
+13:09 Co-investing with PE: margin as out-of-the-money options - Chris Taylor, PE FunCast (source at 35:32: https://podcasts.apple.com/gb/podcast/from-hype-to-impact-deploying-genai-in-real-businesses/id712327513?i=1000700771645)
+
+Delivery, evals and getting to production
+14:02 North Star: a business case in dollars - Eddie Siegel, Marktechpost (source at 09:42: https://www.youtube.com/watch?v=4o7PCGd63i4&amp;t=582s)
+15:19 Start simple, add complexity when evals say so - Eddie Siegel, Marktechpost (source at 12:31: https://www.youtube.com/watch?v=4o7PCGd63i4&amp;t=751s)
+17:20 Blind SME grading of old vs new output - Chris Taylor, Proof of Work (source at 09:52: https://www.youtube.com/watch?v=sVb3QmqucEg&amp;t=592s)
+
+Adoption and change management
+18:01 Build into the existing UI, not a new chatbot - Chris Taylor, PE FunCast (source at 29:43: https://podcasts.apple.com/gb/podcast/from-hype-to-impact-deploying-genai-in-real-businesses/id712327513?i=1000700771645)
+19:51 Change management: automate the part people dislike - Hugh Wimberly, Every Thesis panel (source at 22:38: https://www.youtube.com/watch?v=7rNz3bheY6k&amp;t=1358s)
+
+Team shape and productizing
+21:40 Pods stay small: four right people - the Ode team, Latent Space (source at 49:38: https://www.youtube.com/watch?v=KpqDOP3YoTo&amp;t=2978s)
+22:29 Hire generalists, train them on the job - Chris Taylor, TechCrunch Equity (source at 23:10: https://www.youtube.com/watch?v=ZMqVpeOZZ6I&amp;t=1390s)
+23:35 Frameworks go obsolete; repeat use cases suit services - the Ode team, Latent Space (source at 59:48: https://www.youtube.com/watch?v=KpqDOP3YoTo&amp;t=3588s)
+24:34 Evals tell you when agents are ready; learning lives in people - the Ode team, Latent Space (source at 1:01:30: https://www.youtube.com/watch?v=KpqDOP3YoTo&amp;t=3690s)
+
+All audio belongs to the original podcasts and their creators. These are short excerpts compiled for personal listening and study; use the source links to hear the full episodes.</description>
+   <content:encoded><![CDATA[<p>21 short clips from 6 episodes with Ode with Anthropic (formerly Fractional AI): how an AI-native services firm scopes, prices, builds and staffs engagements. A soft tone marks each switch to a new podcast, and a two-note chime marks each new theme. There is no narrator.</p><p>KEY TAKEAWAYS FOR SIMPLADOCS AI &amp; BUSINESS STRATEGY</p><ul><li>Sell outcomes with small, elite pods (about four people), not hours. Hourly billing punishes you when AI makes the work faster.</li><li>Agree one dollar-denominated business case before scoping. Skip the "500 POCs" trap: ship one production-grade phase one in 2 to 4 months and use it to sell the roadmap.</li><li>Put an eval in place in week one and start with the simplest system. Blind grading of old versus new output by the client's own expert is the proof.</li><li>Offer at-risk or value-based pricing only where a per-unit metric exists, and keep a base fee that covers salaries. The $250K starting-project figure is from March 2025, so treat it as dated.</li><li>Build into the screens people already use and automate the part of the job they dislike. A new chatbot is the wrong default.</li></ul><p>SOURCE PODCASTS</p><ul><li><a href="https://techcrunch.com/video/inside-ode-with-anthropic-the-startup-betting-ai-services-are-the-future-of-enterprise/">TechCrunch Equity: Inside Ode with Anthropic, the startup betting AI services are the future of enterprise</a> (2026-07-15)</li><li><a href="https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/inside_ode_with_anthropic_s_1_5b_ai_services_bet_eddie_siegel_hugh_wimberly">Latent Space: Inside Ode with Anthropic's $1.5B AI Services Bet (Eddie Siegel &amp; Hugh Wimberly)</a> (2026-12-04)</li><li><a href="https://www.youtube.com/watch?v=7rNz3bheY6k">Every (Thesis panel): Anthropic &amp; Ode Engineers on How Established Companies Win with AI</a> (2026-11-16)</li><li><a href="https://www.buzzsprout.com/2557757/episodes/18227569-chris-taylor-fractional-ai-84-cost-savings-30-second-turnarounds-the-pe-playbook-for-production-grade-ai">Proof of Work: AI Value Creation: Chris Taylor, Fractional AI | 84% Cost Savings &amp; 30-Second Turnarounds: The PE Playbook for Production-Grade AI</a> (2025-11-20)</li><li><a href="https://podcasts.apple.com/gb/podcast/from-hype-to-impact-deploying-genai-in-real-businesses/id712327513?i=1000700771645">Private Equity FunCast: From Hype to Impact: Deploying GenAI in Real Businesses</a> (2025-03-25)</li><li><a href="https://www.youtube.com/watch?v=4o7PCGd63i4">Marktechpost: Exclusive Talk with Eddie Siegel, CTO/Co-Founder at Ode with Anthropic</a> (2026-09-24)</li></ul><p>TIMESTAMP INDEX</p><p>Why AI-native services</p><ul><li>00:00 Four-person teams can transform a business - Chris Taylor and Eddie Siegel, TechCrunch Equity (<a href="https://www.youtube.com/watch?v=ZMqVpeOZZ6I&amp;t=1711s">source at 28:31</a>)</li><li>01:21 Be a tiny elite team, not an hourly mega-firm - the Ode team, Latent Space (<a href="https://www.youtube.com/watch?v=KpqDOP3YoTo&amp;t=1899s">source at 31:39</a>)</li><li>01:55 Why Anthropic and PE: buying Claude doesn't transform a company - the Ode team, Latent Space (<a href="https://www.youtube.com/watch?v=KpqDOP3YoTo&amp;t=2071s">source at 34:31</a>)</li></ul><p>Selling and scoping</p><ul><li>03:36 Pulling out the process experts can't articulate - Hugh Wimberly, Every Thesis panel (<a href="https://www.youtube.com/watch?v=7rNz3bheY6k&amp;t=455s">source at 07:35</a>)</li><li>05:03 Scoping an engagement: day-in-the-life interviews - the Ode team, Latent Space (<a href="https://www.youtube.com/watch?v=KpqDOP3YoTo&amp;t=2871s">source at 47:51</a>)</li><li>05:58 Bad client ideas: the "build me a chatbot" ask - the Ode team, Latent Space (<a href="https://www.youtube.com/watch?v=KpqDOP3YoTo&amp;t=3817s">source at 1:03:37</a>)</li><li>06:38 Declining or de-risking risky asks - the Ode team, Latent Space (<a href="https://www.youtube.com/watch?v=KpqDOP3YoTo&amp;t=4010s">source at 1:06:50</a>)</li><li>08:07 The "500 POCs" trap - Chris Taylor, Proof of Work (<a href="https://www.youtube.com/watch?v=sVb3QmqucEg&amp;t=837s">source at 13:57</a>)</li><li>09:55 Rank 10-20 ideas, ship a small phase one - Chris Taylor, Proof of Work (<a href="https://www.youtube.com/watch?v=sVb3QmqucEg&amp;t=1006s">source at 16:46</a>)</li></ul><p>Pricing and outcome-based deals</p><ul><li>11:33 A ~$250K, 2-4 month starting project - Chris Taylor, PE FunCast (<a href="https://podcasts.apple.com/gb/podcast/from-hype-to-impact-deploying-genai-in-real-businesses/id712327513?i=1000700771645">source at 33:08</a>)</li><li>12:17 Value-based and at-risk pricing - the Ode team, Latent Space (<a href="https://www.youtube.com/watch?v=KpqDOP3YoTo&amp;t=3075s">source at 51:15</a>)</li><li>13:09 Co-investing with PE: margin as out-of-the-money options - Chris Taylor, PE FunCast (<a href="https://podcasts.apple.com/gb/podcast/from-hype-to-impact-deploying-genai-in-real-businesses/id712327513?i=1000700771645">source at 35:32</a>)</li></ul><p>Delivery, evals and getting to production</p><ul><li>14:02 North Star: a business case in dollars - Eddie Siegel, Marktechpost (<a href="https://www.youtube.com/watch?v=4o7PCGd63i4&amp;t=582s">source at 09:42</a>)</li><li>15:19 Start simple, add complexity when evals say so - Eddie Siegel, Marktechpost (<a href="https://www.youtube.com/watch?v=4o7PCGd63i4&amp;t=751s">source at 12:31</a>)</li><li>17:20 Blind SME grading of old vs new output - Chris Taylor, Proof of Work (<a href="https://www.youtube.com/watch?v=sVb3QmqucEg&amp;t=592s">source at 09:52</a>)</li></ul><p>Adoption and change management</p><ul><li>18:01 Build into the existing UI, not a new chatbot - Chris Taylor, PE FunCast (<a href="https://podcasts.apple.com/gb/podcast/from-hype-to-impact-deploying-genai-in-real-businesses/id712327513?i=1000700771645">source at 29:43</a>)</li><li>19:51 Change management: automate the part people dislike - Hugh Wimberly, Every Thesis panel (<a href="https://www.youtube.com/watch?v=7rNz3bheY6k&amp;t=1358s">source at 22:38</a>)</li></ul><p>Team shape and productizing</p><ul><li>21:40 Pods stay small: four right people - the Ode team, Latent Space (<a href="https://www.youtube.com/watch?v=KpqDOP3YoTo&amp;t=2978s">source at 49:38</a>)</li><li>22:29 Hire generalists, train them on the job - Chris Taylor, TechCrunch Equity (<a href="https://www.youtube.com/watch?v=ZMqVpeOZZ6I&amp;t=1390s">source at 23:10</a>)</li><li>23:35 Frameworks go obsolete; repeat use cases suit services - the Ode team, Latent Space (<a href="https://www.youtube.com/watch?v=KpqDOP3YoTo&amp;t=3588s">source at 59:48</a>)</li><li>24:34 Evals tell you when agents are ready; learning lives in people - the Ode team, Latent Space (<a href="https://www.youtube.com/watch?v=KpqDOP3YoTo&amp;t=3690s">source at 1:01:30</a>)</li></ul><p>All audio belongs to the original podcasts and their creators. These are short excerpts compiled for personal listening and study; use the source links to hear the full episodes.</p>]]></content:encoded>
+   <itunes:summary>21 short clips from 6 episodes with Ode with Anthropic (formerly Fractional AI): how an AI-native services firm scopes, prices, builds and staffs engagements. A soft tone marks each switch to a new podcast, and a two-note chime marks each new theme. There is no narrator.</itunes:summary>
+   <enclosure url="https://github.com/shurtador/PodcastSommelier/releases/download/ep-001/001-ode-ai-services-playbook.mp3" length="19080555" type="audio/mpeg"/>
+   <guid isPermaLink="false">mashup-feed-001-ode-ai-services-playbook</guid>
+   <pubDate>Fri, 11 Dec 2026 09:00:00 -0500</pubDate>
+   <itunes:duration>1579</itunes:duration>
+   <itunes:episode>1</itunes:episode>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:image href="https://shurtador.github.io/PodcastSommelier/cover.jpg"/>
+   <podcast:chapters url="https://shurtador.github.io/PodcastSommelier/chapters/001-ode-ai-services-playbook.json" type="application/json+chapters"/>
+  </item>
+ </channel>
+</rss>

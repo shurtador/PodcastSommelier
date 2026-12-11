@@ -1,0 +1,112 @@
+{
+ "version": "1.2.0",
+ "title": "001 | Ode: the AI services playbook (27-minute mashup)",
+ "podcastName": "Podcast Sommelier",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "[Why AI-native services] Four-person teams can transform a business - Chris Taylor and Eddie Siegel (TechCrunch Equity)",
+   "url": "https://www.youtube.com/watch?v=ZMqVpeOZZ6I&t=1711s"
+  },
+  {
+   "startTime": 81.248,
+   "title": "[Why AI-native services] Be a tiny elite team, not an hourly mega-firm - the Ode team (Latent Space)",
+   "url": "https://www.youtube.com/watch?v=KpqDOP3YoTo&t=1899s"
+  },
+  {
+   "startTime": 115.711,
+   "title": "[Why AI-native services] Why Anthropic and PE: buying Claude doesn't transform a company - the Ode team (Latent Space)",
+   "url": "https://www.youtube.com/watch?v=KpqDOP3YoTo&t=2071s"
+  },
+  {
+   "startTime": 216.43,
+   "title": "[Selling and scoping] Pulling out the process experts can't articulate - Hugh Wimberly (Every Thesis panel)",
+   "url": "https://www.youtube.com/watch?v=7rNz3bheY6k&t=455s"
+  },
+  {
+   "startTime": 303.251,
+   "title": "[Selling and scoping] Scoping an engagement: day-in-the-life interviews - the Ode team (Latent Space)",
+   "url": "https://www.youtube.com/watch?v=KpqDOP3YoTo&t=2871s"
+  },
+  {
+   "startTime": 358.298,
+   "title": "[Selling and scoping] Bad client ideas: the \"build me a chatbot\" ask - the Ode team (Latent Space)",
+   "url": "https://www.youtube.com/watch?v=KpqDOP3YoTo&t=3817s"
+  },
+  {
+   "startTime": 398.763,
+   "title": "[Selling and scoping] Declining or de-risking risky asks - the Ode team (Latent Space)",
+   "url": "https://www.youtube.com/watch?v=KpqDOP3YoTo&t=4010s"
+  },
+  {
+   "startTime": 487.02,
+   "title": "[Selling and scoping] The \"500 POCs\" trap - Chris Taylor (Proof of Work)",
+   "url": "https://www.youtube.com/watch?v=sVb3QmqucEg&t=837s"
+  },
+  {
+   "startTime": 595.352,
+   "title": "[Selling and scoping] Rank 10-20 ideas, ship a small phase one - Chris Taylor (Proof of Work)",
+   "url": "https://www.youtube.com/watch?v=sVb3QmqucEg&t=1006s"
+  },
+  {
+   "startTime": 693.626,
+   "title": "[Pricing and outcome-based deals] A ~$250K, 2-4 month starting project - Chris Taylor (PE FunCast)",
+   "url": "https://podcasts.apple.com/gb/podcast/from-hype-to-impact-deploying-genai-in-real-businesses/id712327513?i=1000700771645"
+  },
+  {
+   "startTime": 737.293,
+   "title": "[Pricing and outcome-based deals] Value-based and at-risk pricing - the Ode team (Latent Space)",
+   "url": "https://www.youtube.com/watch?v=KpqDOP3YoTo&t=3075s"
+  },
+  {
+   "startTime": 789.075,
+   "title": "[Pricing and outcome-based deals] Co-investing with PE: margin as out-of-the-money options - Chris Taylor (PE FunCast)",
+   "url": "https://podcasts.apple.com/gb/podcast/from-hype-to-impact-deploying-genai-in-real-businesses/id712327513?i=1000700771645"
+  },
+  {
+   "startTime": 842.549,
+   "title": "[Delivery, evals and getting to production] North Star: a business case in dollars - Eddie Siegel (Marktechpost)",
+   "url": "https://www.youtube.com/watch?v=4o7PCGd63i4&t=582s"
+  },
+  {
+   "startTime": 919.352,
+   "title": "[Delivery, evals and getting to production] Start simple, add complexity when evals say so - Eddie Siegel (Marktechpost)",
+   "url": "https://www.youtube.com/watch?v=4o7PCGd63i4&t=751s"
+  },
+  {
+   "startTime": 1040.908,
+   "title": "[Delivery, evals and getting to production] Blind SME grading of old vs new output - Chris Taylor (Proof of Work)",
+   "url": "https://www.youtube.com/watch?v=sVb3QmqucEg&t=592s"
+  },
+  {
+   "startTime": 1081.252,
+   "title": "[Adoption and change management] Build into the existing UI, not a new chatbot - Chris Taylor (PE FunCast)",
+   "url": "https://podcasts.apple.com/gb/podcast/from-hype-to-impact-deploying-genai-in-real-businesses/id712327513?i=1000700771645"
+  },
+  {
+   "startTime": 1191.508,
+   "title": "[Adoption and change management] Change management: automate the part people dislike - Hugh Wimberly (Every Thesis panel)",
+   "url": "https://www.youtube.com/watch?v=7rNz3bheY6k&t=1358s"
+  },
+  {
+   "startTime": 1300.247,
+   "title": "[Team shape and productizing] Pods stay small: four right people - the Ode team (Latent Space)",
+   "url": "https://www.youtube.com/watch?v=KpqDOP3YoTo&t=2978s"
+  },
+  {
+   "startTime": 1349.79,
+   "title": "[Team shape and productizing] Hire generalists, train them on the job - Chris Taylor (TechCrunch Equity)",
+   "url": "https://www.youtube.com/watch?v=ZMqVpeOZZ6I&t=1390s"
+  },
+  {
+   "startTime": 1415.411,
+   "title": "[Team shape and productizing] Frameworks go obsolete; repeat use cases suit services - the Ode team (Latent Space)",
+   "url": "https://www.youtube.com/watch?v=KpqDOP3YoTo&t=3588s"
+  },
+  {
+   "startTime": 1474.167,
+   "title": "[Team shape and productizing] Evals tell you when agents are ready; learning lives in people - the Ode team (Latent Space)",
+   "url": "https://www.youtube.com/watch?v=KpqDOP3YoTo&t=3690s"
+  }
+ ]
+}
